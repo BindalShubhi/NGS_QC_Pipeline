@@ -1,0 +1,65 @@
+
+<html>
+<head>
+      <title>NGS QC Report</title>
+      <style>
+          body {
+              font-family: Arial, sans-serif;
+              margin: 40px;
+          }
+          h1 {
+               color: #2c3e50;
+          }
+          .pass { color: green; font-weight: bold; }
+          .warn { color: orange; font-weight: bold; }
+          .fail { color: red; font-weight: bold; }
+          table{
+                border-collapse: collapse;
+                width: 60%;
+          }
+          th, td{
+                border: 1px solid #ccc;
+                padding: 8px;
+                text-align: left;
+          }
+          th{
+              background-color: #f4f4f4;
+          }
+        </style>
+    </head>
+    <body>
+
+    <h1>NGS Quality Control Report</h1>
+    
+    <p><strong>Sample:</strong>test_sample</p>
+    <p><strong>Generated:</strong>2026-02-28 17:40:57</p>
+
+    <h2>Summary Statistics</h2>
+    <table>
+        <tr><th>Total Reads</th><td>3</td></tr>
+        <tr><th>Reads Retained</th><td>3</td></tr>
+        <tr><th>Retention (%)</th><td>100.0</td></tr>
+        <tr><th>Mean Read Length</th><td>20.0</td></tr>
+        <tr><th>Mean Quality Score</th><td>40.0</td></tr>
+    </table>
+
+    <h2>QC Assessment</h2>
+    <table>
+         <tr><th>Metric</th><th>Status</th></tr>
+         <tr><td>Quality</td><td class="pass">PASS</td></tr>
+         <tr><td>Read Retention</td><td class="pass">PASS</td></tr>
+         <tr><td>Read Length</td><td class="fail">FAIL</td></tr>
+         <tr><td><b>Overall</b></td><td class="fail"><b>FAIL</b></td>
+         </tr>
+    </table>
+
+    <h2>Interpretation</h2>
+    <ul>
+       <li>PASS: Data is suitable for downstream analysis.</li>
+       <li>WARN: Data usable, but trimming or caution advised.</li>
+       <li>FAIL: Data quality insufficient; resequencing recommended.</li>
+    </ul>
+
+    </body>
+    </html>
+    
